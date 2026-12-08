@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nutrifin – Tietosuojaseloste / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6faf7;
+      --card: #ffffff;
+      --text: #152119;
+      --muted: #4b5d52;
+      --accent: #15803d;
+      --border: #d7e3db;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1612;
+        --card: #17211b;
+        --text: #e6efe9;
+        --muted: #a2b5a9;
+        --accent: #4ade80;
+        --border: #2a3930;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 32px auto;
+      padding: 0 16px 48px;
+    }
+    nav.top-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+    nav.top-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.top-links a:hover {
+      text-decoration: underline;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin: 0 0 6px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 10px;
+      color: var(--accent);
+    }
+    .divider-heading {
+      margin: 36px 0 8px;
+      padding-top: 24px;
+      border-top: 2px solid var(--border);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="top-links">
+      <a href="#fi">Suomeksi</a>
+      <span>·</span>
+      <a href="#en">In English</a>
+      <span>·</span>
+      <a href="terms.html">Käyttöehdot / Terms of Service</a>
+    </nav>
+
+    <div id="fi">
+      <h1>Nutrifin – Tietosuojaseloste</h1>
+      <p class="meta">Päivitetty: 8.12.2026 · Sovellustunnus: <code>fi.nutrifin.nativeapp</code></p>
+
+      <section>
+        <h2>1. Yhteenveto</h2>
+        <p>
+          Nutrifin on suomalainen ravitsemus- ja hyvinvointisovellus, joka on suunniteltu yksityisyys edellä.
+          Sovellus ei vaadi käyttäjätiliä, ei sisällä mainoksia eikä kerää analytiikka-, telemetria- tai seurantatietoja.
+          Kehittäjällä ei ole taustapalvelinta, johon henkilökohtaisia ravitsemus- tai terveystietojasi lähetettäisiin.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Laitteelle tallennettavat tiedot</h2>
+        <p>Kaikki henkilökohtaiset tietosi tallennetaan paikallisesti vain omalle laitteellesi:</p>
+        <ul>
+          <li>Ruokapäiväkirja, ateriamallit, omat elintarvikkeet, reseptit ja ostoslistat</li>
+          <li>Painomerkinnät, tavoitepaino, vesikirjaukset, paastojaksot, treenipäivämerkinnät sekä energia- ja ravintotavoitteet</li>
+          <li>Sovelluksen asetukset, kieli ja ruokavaliotoiveet</li>
+        </ul>
+        <p>
+          Automaattinen Google Drive- ja ADB-pilvivarmuuskopiointi on estetty sovelluksessa.
+          Voit halutessasi viedä tai tuoda tietosi JSON-varmuuskopiotiedostona, jakaa jaksokohtaisen tekstiraportin valitsemaasi sovellukseen sekä poistaa kaikki henkilökohtaiset tiedot pysyvästi Asetuksissa.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Verkkoyhteydet ja kolmannet osapuolet</h2>
+        <p>Sovellus käyttää suojattua HTTPS-yhteyttä vain seuraavissa käyttäjän käynnistämissä toiminnoissa:</p>
+        <ul>
+          <li><strong>Elintarvikehaut:</strong> Kun haet verkosta tuotetta tai skannaat viivakoodin, hakutermi tai viivakoodi lähetetään Open Food Facts- tai THL Fineli -palveluun ravintotietojen hakemiseksi ilman henkilöllisyyttäsi yksilöivää tunnistetta.</li>
+          <li><strong>Google Play -tilaukset:</strong> Nutrifin Pro -tilauksen osto ja tilausoikeuden voimassaolon tarkistus käsitellään suoraan Google Play Billing -palvelun kautta. Kehittäjä ei vastaanota maksukortti- tai laskutustietojasi.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Laitteen käyttöoikeudet ja Health Connect</h2>
+        <ul>
+          <li><strong>Kamera (<code>CAMERA</code>):</strong> Viivakoodien skannaus, ruokakuvien tunnistus ja ravintosisältötaulukon tekstintunnistus (OCR). Kuvat käsitellään paikallisesti laitteellasi (Google ML Kit / Android AICore), eikä kuvia tallenneta tai lähetetä Nutrifinin palvelimille.</li>
+          <li><strong>Mikrofoni (<code>RECORD_AUDIO</code>):</strong> Valinnainen äänihaku elintarvikkeiden etsimiseen. Android 12+ -laitteilla suositaan laitteen sisäistä puheentunnistusta.</li>
+          <li><strong>Ilmoitukset (<code>POST_NOTIFICATIONS</code>):</strong> Valinnaiset paikalliset muistutukset aamupunnituksesta, veden juonnista ja iltakirjauksesta.</li>
+          <li>
+            <strong>Health Connect (valinnainen, Nutrifin Pro):</strong> Luvallasi Nutrifin voi lukea ja valinnaisesti kirjoittaa seuraavia tietoja laitteen Health Connect -palvelun kanssa:
+            <ul>
+              <li><em>Lukuoikeudet</em> (<code>READ_WEIGHT</code>, <code>READ_STEPS</code>, <code>READ_EXERCISE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_HYDRATION</code>): tuo painomittaukset painokäyrälle, näyttää päivittäiset askeleet, aktiivikalorit ja harjoitukset (sekä merkitsee harjoituspäivät automaattisesti, jos treenipäiväjaksotus on käytössä) ja täydentää kirjaamattomien päivien vedenkulutuksen.</li>
+              <li><em>Valinnaiset kirjoitusoikeudet</em> (<code>WRITE_WEIGHT</code>, <code>WRITE_HYDRATION</code>, <code>WRITE_NUTRITION</code>): vain jos kytket viennin itse päälle, sovellus vie Nutrifiniin kirjatut punnitukset, vedenkulutuksen ja aterioiden ravintoarvot (energia, proteiini, hiilihydraatit, rasva ja kuitu) laitteesi Health Connectiin.</li>
+            </ul>
+            Health Connectista saatuja tietoja käsitellään yksinomaan paikallisesti laitteellasi sovelluksen terveys- ja ravitsemusominaisuuksien tarjoamiseksi. Tietoja ei koskaan lähetetä ulkoisille palvelimille, myydä tai käytetä mainontaan, profilointiin tai analytiikkaan Google Playn Health Connect -käytäntöjen (mukaan lukien Limited Use -vaatimukset) mukaisesti.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Lääketieteellinen vastuuvapaus</h2>
+        <p>
+          Nutrifin on ravitsemuksen ja hyvinvoinnin apuväline, ei lääkinnällinen laite.
+          Ravintolaskelmat, kulutusarviot, painoennusteet, diabeetikolle sopivien ruokien suodatus ja muut suositukset ovat suuntaa-antavia eivätkä korvaa lääkärin tai ravitsemusterapeutin ohjausta.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Yhteystiedot</h2>
+        <p>
+          Tietosuojaan tai sovellukseen liittyvissä kysymyksissä voit ottaa yhteyttä kehittäjään osoitteessa:
+          <strong><a href="mailto:hoitoapuri@proton.me">hoitoapuri@proton.me</a></strong>
+        </p>
+      </section>
+    </div>
+
+    <div id="en" lang="en">
+      <h1 class="divider-heading">Nutrifin – Privacy Policy (English)</h1>
+      <p class="meta">Last updated: December 8, 2026 · Package ID: <code>fi.nutrifin.nativeapp</code></p>
+
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          Nutrifin is a privacy-first nutrition and wellness tracking application.
+          The app requires no user account, contains no advertisements, and collects no analytics, telemetry, or tracking data.
+          The developer operates no backend server collecting your personal nutrition or health records.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>All personal logs and preferences are stored locally on your device only:</p>
+        <ul>
+          <li>Food diary entries, meal templates, custom foods, recipes, and grocery lists</li>
+          <li>Weight logs, target weight, hydration logs, fasting sessions, training-day markers, and nutrition goals</li>
+          <li>App preferences, language selection, and dietary filters</li>
+        </ul>
+        <p>
+          Automatic cloud backup (Google Drive / ADB backup) is disabled. You remain in full control of your data and can export or import a JSON backup file, share a plain-text period report to an app of your choice, or permanently delete all personal data at any time in Settings.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Network Connections &amp; Third-Party Services</h2>
+        <p>Nutrifin uses encrypted HTTPS connections solely for actions you initiate:</p>
+        <ul>
+          <li><strong>Food &amp; Barcode Lookups:</strong> When you search online or scan a barcode, the search term or barcode is sent to Open Food Facts or THL Fineli to retrieve product nutrition facts without attaching any personal user identifier.</li>
+          <li><strong>Google Play Subscriptions:</strong> Nutrifin Pro subscription purchases and entitlement verification are handled directly by Google Play Billing. The developer never receives your payment card or billing details.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Device Permissions &amp; Health Connect</h2>
+        <ul>
+          <li><strong>Camera (<code>CAMERA</code>):</strong> Used for barcode scanning, meal photo recognition, and nutrition label OCR. Images are processed locally on-device (Google ML Kit / Android AICore) and are never uploaded to developer servers.</li>
+          <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Optional voice search for foods, preferring on-device speech recognition on Android 12+.</li>
+          <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional local reminders for weigh-ins, hydration, and completing your evening food diary.</li>
+          <li>
+            <strong>Health Connect (optional, Nutrifin Pro):</strong> With your explicit permission, Nutrifin can read and optionally write the following Health Connect data types:
+            <ul>
+              <li><em>Read access</em> (<code>READ_WEIGHT</code>, <code>READ_STEPS</code>, <code>READ_EXERCISE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_HYDRATION</code>): imports scale weigh-ins into your weight trend, displays daily steps, active calories burned, and workouts (automatically marking training days when training-day cycling is enabled), and imports daily hydration on days with no local water log.</li>
+              <li><em>Optional write access</em> (<code>WRITE_WEIGHT</code>, <code>WRITE_HYDRATION</code>, <code>WRITE_NUTRITION</code>): only when you explicitly enable export in the app, exports your logged weigh-ins, daily water intake, and per-meal nutrition totals (calories, protein, carbohydrates, fat, and dietary fibre) to Health Connect on your device.</li>
+            </ul>
+            The use of information received from Health Connect adheres to the Health Connect Permissions Policy, including the Limited Use requirements. All Health Connect data is processed exclusively locally on your device to provide user-facing health and nutrition features and is never transmitted to external servers, sold, or used for advertising, profiling, or analytics.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Medical Disclaimer</h2>
+        <p>
+          Nutrifin is a general nutrition and wellness tool, not a medical device.
+          Nutrition calculations, energy expenditure estimates, weight forecasts, diabetes-friendly food filtering, and coaching tips are informational only and do not replace professional medical or dietitian advice.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Contact</h2>
+        <p>
+          For any privacy or application questions, please contact the developer at:
+          <strong><a href="mailto:hoitoapuri@proton.me">hoitoapuri@proton.me</a></strong>
+        </p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
