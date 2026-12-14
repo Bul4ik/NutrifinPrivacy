@@ -101,7 +101,7 @@
 
     <div id="fi">
       <h1>Nutrifin – Tietosuojaseloste</h1>
-      <p class="meta">Päivitetty: 8.12.2026 · Sovellustunnus: <code>fi.nutrifin.nativeapp</code></p>
+      <p class="meta">Päivitetty: 14.12.2026 · Sovellustunnus: <code>fi.nutrifin.nativeapp</code></p>
 
       <section>
         <h2>1. Yhteenveto</h2>
@@ -131,6 +131,8 @@
         <p>Sovellus käyttää suojattua HTTPS-yhteyttä vain seuraavissa käyttäjän käynnistämissä toiminnoissa:</p>
         <ul>
           <li><strong>Elintarvikehaut:</strong> Kun haet verkosta tuotetta tai skannaat viivakoodin, hakutermi tai viivakoodi lähetetään Open Food Facts- tai THL Fineli -palveluun ravintotietojen hakemiseksi ilman henkilöllisyyttäsi yksilöivää tunnistetta.</li>
+          <li><strong>Pilvipohjainen AI-kuvatunnistus (valinnainen):</strong> Kun käytät ruokakuvan tunnistusta (kamera tai galleria) ja <em>Asetukset → AI-kuvatunnistus → Pilvipohjainen Gemini AI -tunnistus</em> on käytössä (oletuksena päällä), pienennetty kuva (enintään 1024 px) sekä mahdollinen kirjoittamasi ruokavihje välitetään salatulla HTTPS-yhteydellä Google Firebase AI Logic (Gemini Developer API) -rajapintaan annoksen, ainesosien ja annoskoon tunnistamista varten. Kuvia ei liitetä käyttäjätiliin eikä kehittäjä tallenna tai kerää niitä omille palvelimille. Voit kytkeä pilvitunnistuksen milloin tahansa pois päältä Asetuksista, jolloin kuvat käsitellään vain laitteellasi.</li>
+          <li><strong>Sovelluksen eheystarkistus (App Check):</strong> Pilvipohjaisen AI-kuvatunnistuksen suojaamiseksi luvattomalta käytöltä sovellus käyttää Google Play Integrity- ja Firebase App Check -palveluja pyyntöjen aitouden varmentamiseen ilman henkilötietoja.</li>
           <li><strong>Google Play -tilaukset:</strong> Nutrifin Pro -tilauksen osto ja tilausoikeuden voimassaolon tarkistus käsitellään suoraan Google Play Billing -palvelun kautta. Kehittäjä ei vastaanota maksukortti- tai laskutustietojasi.</li>
         </ul>
       </section>
@@ -138,7 +140,7 @@
       <section>
         <h2>4. Laitteen käyttöoikeudet ja Health Connect</h2>
         <ul>
-          <li><strong>Kamera (<code>CAMERA</code>):</strong> Viivakoodien skannaus, ruokakuvien tunnistus ja ravintosisältötaulukon tekstintunnistus (OCR). Kuvat käsitellään paikallisesti laitteellasi (Google ML Kit / Android AICore), eikä kuvia tallenneta tai lähetetä Nutrifinin palvelimille.</li>
+          <li><strong>Kamera (<code>CAMERA</code>):</strong> Viivakoodien skannaus, ravintosisältötaulukon tekstintunnistus (OCR) ja ruokakuvien tunnistus. Viivakoodi- ja ravintotaulukko-OCR käsitellään aina paikallisesti laitteellasi. Ruokakuvat välitetään salatusti Google Gemini AI -palvelulle tunnistuksen ajaksi (ilman käyttäjätiliä tai pysyvää tallennusta) tai käsitellään kokonaan paikallisesti laitteellasi (Google ML Kit / Android AICore), jos kytket pilvitunnistuksen pois Asetuksista tai yhteys puuttuu.</li>
           <li><strong>Mikrofoni (<code>RECORD_AUDIO</code>):</strong> Valinnainen äänihaku elintarvikkeiden etsimiseen. Android 12+ -laitteilla suositaan laitteen sisäistä puheentunnistusta.</li>
           <li><strong>Ilmoitukset (<code>POST_NOTIFICATIONS</code>):</strong> Valinnaiset paikalliset muistutukset aamupunnituksesta, veden juonnista ja iltakirjauksesta.</li>
           <li>
@@ -171,7 +173,7 @@
 
     <div id="en" lang="en">
       <h1 class="divider-heading">Nutrifin – Privacy Policy (English)</h1>
-      <p class="meta">Last updated: December 8, 2026 · Package ID: <code>fi.nutrifin.nativeapp</code></p>
+      <p class="meta">Last updated: December 14, 2026 · Package ID: <code>fi.nutrifin.nativeapp</code></p>
 
       <section>
         <h2>1. Overview</h2>
@@ -200,6 +202,8 @@
         <p>Nutrifin uses encrypted HTTPS connections solely for actions you initiate:</p>
         <ul>
           <li><strong>Food &amp; Barcode Lookups:</strong> When you search online or scan a barcode, the search term or barcode is sent to Open Food Facts or THL Fineli to retrieve product nutrition facts without attaching any personal user identifier.</li>
+          <li><strong>Cloud AI Meal Photo Recognition (Optional):</strong> When you analyze a food photo (via camera or gallery) and <em>Settings → AI photo recognition → Cloud Gemini AI recognition</em> is enabled (on by default), a resized photo (up to 1024 px) and any optional food hint you enter are sent over an encrypted HTTPS connection to Google Firebase AI Logic (Gemini Developer API) to identify the dish, components, and portion size. Photos are not linked to a user account and are never stored on developer servers. You can disable cloud recognition at any time in Settings to restrict photo analysis strictly to on-device models.</li>
+          <li><strong>App Integrity Verification (App Check):</strong> To protect cloud AI photo recognition from abuse, the app sends a Google Play Integrity / Firebase App Check attestation token to verify request authenticity without personal user identifiers.</li>
           <li><strong>Google Play Subscriptions:</strong> Nutrifin Pro subscription purchases and entitlement verification are handled directly by Google Play Billing. The developer never receives your payment card or billing details.</li>
         </ul>
       </section>
@@ -207,7 +211,7 @@
       <section>
         <h2>4. Device Permissions &amp; Health Connect</h2>
         <ul>
-          <li><strong>Camera (<code>CAMERA</code>):</strong> Used for barcode scanning, meal photo recognition, and nutrition label OCR. Images are processed locally on-device (Google ML Kit / Android AICore) and are never uploaded to developer servers.</li>
+          <li><strong>Camera (<code>CAMERA</code>):</strong> Used for barcode scanning, nutrition label OCR, and meal photo recognition. Barcode scanning and nutrition label OCR are always processed locally on-device. Meal photos are processed transiently via encrypted Google Gemini AI requests (without an account or persistent storage on developer servers) or strictly on-device (Google ML Kit / Android AICore) when cloud recognition is turned off in Settings or when offline.</li>
           <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Optional voice search for foods, preferring on-device speech recognition on Android 12+.</li>
           <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional local reminders for weigh-ins, hydration, and completing your evening food diary.</li>
           <li>
